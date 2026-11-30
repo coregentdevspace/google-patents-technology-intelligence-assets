@@ -1,0 +1,1 @@
+# google-patents-technology-intelligence-assets
