@@ -1,0 +1,1851 @@
+[
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US12722494B2",
+    "canonicalPublicationId": "US12722494B2",
+    "sourceUrl": "https://patents.google.com/patent/US12722494B2/en",
+    "title": "Vehicle, controller of vehicle, and control method for vehicle",
+    "snippet": "A vehicle includes: a battery; a thermal management system; and an ECU. The thermal management system includes an electric pump that circulates a heat medium that exchanges heat with the battery. The thermal management system performs thermal management in the vehicle. When a temperature of the …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Ippei TAKESUE",
+    "publicationDate": "2026-09-01",
+    "priorityDate": "2024-04-01",
+    "filingDate": "2025-02-18",
+    "grantDate": "2026-09-01",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": null,
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__a4df2f"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "battery thermal management",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A vehicle includes: a battery; a thermal management system; and an ECU. The thermal management system includes an electric pump that circulates a heat medium that exchanges heat with the battery. The thermal management system performs thermal management in the vehicle. When a temperature of the battery is raised using the thermal management system, ECU controls the electric pump such that a noise caused by driving of the electric pump is suppressed when there is no background noise as compared with when there is a background noise, the background noise being a noise caused by a device other than the electric pump.",
+    "cpcCodes": [
+      "B60H1/323",
+      "B60H1/00885",
+      "B60L1/003",
+      "B60H1/00278",
+      "B60H1/00385",
+      "B60H1/00642",
+      "B60H1/143",
+      "B60L1/02",
+      "B60L58/24",
+      "B60L58/26",
+      "B60L58/27",
+      "H03K7/08",
+      "B60H2001/00307",
+      "B60H2001/006",
+      "B60L2240/12",
+      "B60L2240/545",
+      "B60L2270/14",
+      "B60L2270/142",
+      "B60L2270/46",
+      "B60Y2200/90",
+      "B60Y2306/09",
+      "Y02E60/10",
+      "Y02T10/70"
+    ],
+    "cpcFirstCode": "B60H1/323",
+    "familyId": "94870808",
+    "applicationNumber": "US19/055,693",
+    "priorArtDate": "2024-04-01",
+    "claimsCount": 11,
+    "patentCitationsListed": 21,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 9,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US12676361B2",
+    "canonicalPublicationId": "US12676361B2",
+    "sourceUrl": "https://patents.google.com/patent/US12676361B2/en",
+    "title": "Vehicle, heat exchanger plate and battery pack",
+    "snippet": "… circuit configured to control the cooling mechanism and control a cooling state of the cooling plate, and discloses that a temperature difference among the battery cells is reduced to prevent adverse effects due to unbalance of the battery cells while efficiently and quickly cooling the battery.",
+    "assigneeObserved": "Panasonic Automotive Systems Co., Ltd.",
+    "inventorObserved": "Katsuji Taniguchi",
+    "publicationDate": "2026-07-07",
+    "priorityDate": "2020-03-27",
+    "filingDate": "2022-09-16",
+    "grantDate": "2026-07-07",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": null,
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "panasonic__thermal__813486"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Panasonic"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "battery cooling",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A vehicle includes a first heat exchanger plate and a second heat exchanger plate. The first heat exchanger plate includes a first coolant layer in which a coolant flows and a refrigerant layer in which a refrigerant flows, and the second heat exchanger plate includes a second coolant layer in which the coolant flows. The first coolant layer and the second coolant layer are connected to each other via a coolant layer connection passage.",
+    "cpcCodes": [
+      "H01M10/6568",
+      "B60H1/00814",
+      "B60H1/00885",
+      "B60K1/00",
+      "B60K1/04",
+      "B60K11/02",
+      "B60K11/04",
+      "B60L50/64",
+      "B60L58/24",
+      "B60L58/26",
+      "B60L58/27",
+      "H01M10/613",
+      "H01M10/615",
+      "H01M10/617",
+      "H01M10/625",
+      "H01M10/633",
+      "H01M10/651",
+      "H01M10/6554",
+      "H01M10/6556",
+      "H01M10/6569",
+      "H01M10/663",
+      "H01M50/20",
+      "B60K2001/003",
+      "H01M2220/20",
+      "Y02E60/10",
+      "Y02T10/70"
+    ],
+    "cpcFirstCode": "H01M10/6568",
+    "familyId": "77891220",
+    "applicationNumber": "US17/946,475",
+    "priorArtDate": "2020-03-27",
+    "claimsCount": 18,
+    "patentCitationsListed": 38,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Panasonic Automotive Systems Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 7,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US12537224B2",
+    "canonicalPublicationId": "US12537224B2",
+    "sourceUrl": "https://patents.google.com/patent/US12537224B2/en",
+    "title": "Battery, battery exterior, and measurement method",
+    "snippet": ", the battery 500 includes a solid-state battery section 100 having a power generating element 50 and a reference electrode section 150 . The battery 500 is, for example, an all-solid-state battery. The shape of the battery 500 is, for example, a coin type, a laminate type, a cylindrical type, a …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Makoto Fujino",
+    "publicationDate": "2026-01-27",
+    "priorityDate": "2020-05-27",
+    "filingDate": "2022-11-14",
+    "grantDate": "2026-01-27",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": null,
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A battery includes: a power generating element including a first electrode layer, a second electrode layer, and a first solid electrolyte layer located between the first electrode layer and the second electrode layer; and a reference electrode section including a second solid electrolyte layer having a first main surface in contact with a side surface of the power generating element and a second main surface opposite to the first main surface, and a reference electrode in contact with the second main surface of the second solid electrolyte layer, in which a length of the first main surface is longer than a length of the side surface in a laminating direction in the power generating element.",
+    "cpcCodes": [
+      "H01M10/052",
+      "H01M10/0562",
+      "H01M10/0525",
+      "H01M10/0585",
+      "H01M10/425",
+      "H01M10/48",
+      "H01M4/0407",
+      "H01M2010/4271",
+      "H01M2300/0068",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M10/052",
+    "familyId": "78745302",
+    "applicationNumber": "US18/055,299",
+    "priorArtDate": "2020-05-27",
+    "claimsCount": 14,
+    "patentCitationsListed": 6,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 6,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US12424713B2",
+    "canonicalPublicationId": "US12424713B2",
+    "sourceUrl": "https://patents.google.com/patent/US12424713B2/en",
+    "title": "All solid state battery",
+    "snippet": "What is claimed is: 1. An all solid state battery comprising an anode including at least an anode current collector, a cathode, and a solid electrolyte layer arranged between the anode and the cathode; wherein: a single layer is arranged between the anode current collector and the solid electrolyte …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Ximeng LI",
+    "publicationDate": "2025-09-23",
+    "priorityDate": "2021-04-27",
+    "filingDate": "2022-04-20",
+    "grantDate": "2025-09-23",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": null,
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "toyota__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A main object of the present disclosure is to provide an all solid state battery in which occurrence of short circuit is inhibited. The present disclosure achieves the object by providing an all solid state battery comprising an anode including at least an anode current collector, a cathode, and a solid electrolyte layer arranged between the anode and the cathode; wherein a protective layer containing a Mg-containing particle that contains at least Mg, and also containing a polymer, is arranged between the anode current collector and the solid electrolyte layer.",
+    "cpcCodes": [
+      "H01M50/572",
+      "H01M10/0585",
+      "H01M10/4235",
+      "H01M4/134",
+      "H01M4/382",
+      "H01M4/405",
+      "H01M4/62",
+      "H01M10/052",
+      "H01M10/0562",
+      "H01M2004/021",
+      "H01M2004/027",
+      "H01M2200/00",
+      "H01M2300/0068",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M50/572",
+    "familyId": "83507890",
+    "applicationNumber": "US17/725,167",
+    "priorArtDate": "2021-04-27",
+    "claimsCount": 4,
+    "patentCitationsListed": 11,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 8,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20250170868A1",
+    "canonicalPublicationId": "US20250170868A1",
+    "sourceUrl": "https://patents.google.com/patent/US20250170868A1/en",
+    "title": "Vehicle and heat management system",
+    "snippet": "BACKGROUND ART U.S. Pat. No. 8,402,776B discloses a configuration including a drive system cooling circuit and a battery cooling circuit, which are connected via a four-way valve, and includes a common reservoir tank. US2021/0031588A discloses that a system in which cooling and heating are …",
+    "assigneeObserved": "Panasonic Automotive Systems Co., Ltd.",
+    "inventorObserved": "Katsuji Taniguchi",
+    "publicationDate": "2025-05-29",
+    "priorityDate": "2022-10-24",
+    "filingDate": "2025-01-29",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/0a/28/75/9731f0d0978e15/US20250170868A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "panasonic__thermal__813486"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Panasonic"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "battery cooling",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A vehicle includes a secondary battery, a heat exchange plate, a compressor, a vehicle interior condenser capable of exchanging heat with air in a vehicle interior, and a refrigerant circuit in which a refrigerant is movable between the compressor and the vehicle interior condenser. The refrigerant is capable of exchanging heat with a coolant in the heat exchange plate, and the heat exchange plate is capable of exchanging heat with the secondary battery. The coolant that has exited from the heat exchange plate can circulate and enter the heat exchange plate. The refrigerant moves through the refrigerant circuit and circulates through the compressor, the vehicle interior condenser, the heat exchange plate, and the compressor to warm the air in the vehicle interior using heat generated by the secondary battery.",
+    "cpcCodes": [
+      "B60L50/60",
+      "B60H1/00278",
+      "B60H1/00342",
+      "B60H1/00392",
+      "B60H1/00921",
+      "B60H1/143",
+      "B60H1/22",
+      "B60K11/02",
+      "B60L1/003",
+      "B60L1/02",
+      "B60L50/16",
+      "B60L53/14",
+      "B60L58/27",
+      "B60L9/18",
+      "F25B1/00",
+      "H01M10/613",
+      "H01M10/625",
+      "H01M10/633",
+      "H01M10/6554",
+      "H01M10/6556",
+      "H01M10/6568",
+      "H01M10/6571",
+      "H01M10/663",
+      "B60H2001/00307",
+      "B60H2001/00928",
+      "B60L2210/40",
+      "B60L2240/34",
+      "B60L2240/36",
+      "B60L2240/425",
+      "B60L2240/525",
+      "B60L2240/545",
+      "B60L2240/662",
+      "B60L2270/46",
+      "B60L58/26",
+      "H01M2220/20"
+    ],
+    "cpcFirstCode": "B60L50/60",
+    "familyId": "90830613",
+    "applicationNumber": "US19/040,143",
+    "priorArtDate": "2022-10-24",
+    "claimsCount": 10,
+    "patentCitationsListed": 0,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Panasonic Automotive Systems Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 2,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20250033434A1",
+    "canonicalPublicationId": "US20250033434A1",
+    "sourceUrl": "https://patents.google.com/patent/US20250033434A1/en",
+    "title": "Thermal management circuit",
+    "snippet": "The thermal management circuit includes a battery, a first flow path through which a heat medium in which heat exchange is performed between the battery and the battery flows, a water pump (first flow rate adjusting unit), and a water pump (second flow rate adjusting unit). In the thermal …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Shoichi Akiyama",
+    "publicationDate": "2025-01-30",
+    "priorityDate": "2023-07-28",
+    "filingDate": "2024-05-23",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/58/ef/65/568e5b183f7fce/US20250033434A1.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__a4df2f"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "battery thermal management",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "The thermal management circuit includes a battery, a first flow path through which a heat medium in which heat exchange is performed between the battery and the battery flows, a water pump (first flow rate adjusting unit), and a water pump (second flow rate adjusting unit). In the thermal management circuit, the flow rate of the heat medium is adjusted by each of the water pump and the water pump, whereby the flow state and the stop state are switched. In the above stop state, the flow of the heat medium toward one side in the first flow path and the flow of the heat medium toward the other side in the first flow path are canceled, whereby the flow of the heat medium in the first flow path is stopped.",
+    "cpcCodes": [
+      "B60H1/00278",
+      "B60H1/00885",
+      "B60L58/26",
+      "B60L58/27",
+      "B60H2001/00307",
+      "B60H2001/00935"
+    ],
+    "cpcFirstCode": "B60H1/00278",
+    "familyId": "94373547",
+    "applicationNumber": "US18/671,999",
+    "priorArtDate": "2023-07-28",
+    "claimsCount": 6,
+    "patentCitationsListed": 0,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 8,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240363923A1",
+    "canonicalPublicationId": "US20240363923A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240363923A1/en",
+    "title": "Cooling device for vehicle battery module",
+    "snippet": "into direct contact with the side surfaces 40 a of the bus bars 40 . The cooling pipe portion 42 constitutes a part of a battery cooling circuit 54 in a battery thermal management device 52 shown in FIG. 5 and mounted on the vehicle. The battery thermal management device 52 is configured to execute …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Katsuyuki Hojo",
+    "publicationDate": "2024-10-31",
+    "priorityDate": "2023-04-28",
+    "filingDate": "2024-04-10",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/ca/62/83/98f3151376bcc4/US20240363923A1.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__a4df2f"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "battery thermal management",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A cooling device for cooling a vehicle battery module that includes (i) a plurality of battery cells arranged in a predetermined direction and (ii) a bus bar electrically connecting between external electrodes of each adjacent two of the battery cells. The cooling device includes: a cooling pipe portion configured to guide a cooling liquid onto the battery module such that at least a portion of the bus bar and the cooling liquid are in thermal contact with each other; and a battery cooling circuit configured to cool the bus bar, by circulating the cooling liquid between the cooling pipe portion and a cooler.",
+    "cpcCodes": [
+      "H01M50/209",
+      "H01M10/613",
+      "H01M10/625",
+      "H01M10/6556",
+      "H01M10/6567",
+      "H01M10/6568",
+      "H01M50/507",
+      "B60L50/64",
+      "H01M2220/20",
+      "Y02E60/10"
+    ],
+    "cpcFirstCode": "H01M50/209",
+    "familyId": "93163625",
+    "applicationNumber": "US18/631,841",
+    "priorArtDate": "2023-04-28",
+    "claimsCount": 7,
+    "patentCitationsListed": 0,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 6,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240343142A1",
+    "canonicalPublicationId": "US20240343142A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240343142A1/en",
+    "title": "External coolant and charging system",
+    "snippet": "For example, the system includes a charging device that provides electrical power for charging a battery of the EV. The system also includes a coolant device that transfers coolant to the EV during charging for cooling the battery of the EV. The system also withdraws the coolant from the EV that …",
+    "assigneeObserved": "Toyota Motor Engineering & Manufacturing North America, Inc.",
+    "inventorObserved": "Weiling WANG",
+    "publicationDate": "2024-10-17",
+    "priorityDate": "2023-04-12",
+    "filingDate": "2023-04-12",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/12/e9/e1/1196544a62457f/US20240343142A1.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__813486"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Toyota"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "battery cooling",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "An electric vehicle (EV) charging and cooling system is described that supplies electric power to charge an EV while simultaneously providing coolant to cool the charging components of the EV during the charging process. For example, the system includes a charging device that provides electrical power for charging a battery of the EV. The system also includes a coolant device that transfers coolant to the EV during charging for cooling the battery of the EV. The system also withdraws the coolant from the EV that has been used, and heated to a temperature that may not be suitable for cooling as a result of absorbing heat from the charging components. The system can cool the used coolant back to the cooled temperature to recirculate to the EV throughout a direct current (DC) fast charging process, which provides thermal stability and mitigates damage to the EV from overheating.",
+    "cpcCodes": [
+      "B60L53/302",
+      "B60L53/11",
+      "B60L58/26",
+      "Y02T10/70",
+      "Y02T10/7072"
+    ],
+    "cpcFirstCode": "B60L53/302",
+    "familyId": "93018065",
+    "applicationNumber": "US18/299,485",
+    "priorArtDate": "2023-04-12",
+    "claimsCount": 15,
+    "patentCitationsListed": 0,
+    "citedByListed": 3,
+    "assigneesDetail": [
+      "Toyota Motor Corp",
+      "Toyota Motor Engineering and Manufacturing North America Inc"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 9,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240250291A1",
+    "canonicalPublicationId": "US20240250291A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240250291A1/en",
+    "title": "Positive electrode material, battery using the same, and method for charging …",
+    "snippet": "BACKGROUND 1. Technical Field The present disclosure relates to a positive electrode material, a battery using the same, and a method for charging a battery. 2. Description of the Related Art International Publication No. 2018/025582 discloses an all-solid-state battery that uses a halide solid …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Masashi Sakaida",
+    "publicationDate": "2024-07-25",
+    "priorityDate": "2021-08-06",
+    "filingDate": "2024-01-21",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/32/db/50/febd25a9bf8746/US20240250291A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A positive electrode material of the present disclosure comprises a positive electrode active material and a halide solid electrolyte. The halide solid electrolyte comprises F. The positive electrode active material is capable of occluding and releasing lithium ions at greater than 4.3 V versus lithium. A battery of the present disclosure comprises a positive electrode, a negative electrode, and an electrolyte layer disposed between the positive electrode and the negative electrode. The positive electrode comprises the positive electrode material of the present disclosure.",
+    "cpcCodes": [
+      "H01M4/13",
+      "H01M10/0562",
+      "H01M10/052",
+      "H01M10/0525",
+      "H01M10/44",
+      "H01M4/131",
+      "H01M4/505",
+      "H01M4/525",
+      "H01M4/62",
+      "H01M2300/008",
+      "Y02E60/10"
+    ],
+    "cpcFirstCode": "H01M4/13",
+    "familyId": "85155734",
+    "applicationNumber": "US18/418,294",
+    "priorArtDate": "2021-08-06",
+    "claimsCount": 13,
+    "patentCitationsListed": 0,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 7,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240204376A1",
+    "canonicalPublicationId": "US20240204376A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240204376A1/en",
+    "title": "Battery",
+    "snippet": "a structure including a second solid electrolyte layer in contact with the power generating element so as not to be in contact with more than or equal to two power generating elements of the plurality of power generating elements on a side surface of the solid-state battery section, at least one …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Makoto Fujino",
+    "publicationDate": "2024-06-20",
+    "priorityDate": "2021-05-27",
+    "filingDate": "2023-11-07",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/5a/dd/0b/9088115ffc68b9/US20240204376A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A battery includes: a solid-state battery section having a structure in which a plurality of power generating elements are laminated, each of which has a first electrode layer, a second electrode layer, and a first solid electrolyte layer; and a structure including a second solid electrolyte layer in contact with the power generating element so as not to be in contact with more than or equal to two power generating elements on a side surface of the solid-state battery section, reference electrode section facing the side surface of the solid-state battery section across the second solid electrolyte layer and including a reference electrode in contact with the second solid electrolyte layer, and an insulating member which is disposed so as to surround the second solid electrolyte layer in plan view of the side surface of the solid-state battery section and covers the side surface of the solid-state battery section.",
+    "cpcCodes": [
+      "H01M50/569",
+      "H01M10/0562",
+      "H01M10/0585",
+      "H01M50/209",
+      "H01M50/213",
+      "H01M50/486",
+      "H01M50/51",
+      "H01M50/512",
+      "H01M50/586",
+      "H01M50/593",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M50/569",
+    "familyId": "84228625",
+    "applicationNumber": "US18/504,116",
+    "priorArtDate": "2021-05-27",
+    "claimsCount": 13,
+    "patentCitationsListed": 0,
+    "citedByListed": 1,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 4,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240063518A1",
+    "canonicalPublicationId": "US20240063518A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240063518A1/en",
+    "title": "Battery",
+    "snippet": "a structure including a second solid electrolyte layer having a first principal surface in contact with the at least one power generating element on a side surface of the solid-state battery section and a second principal surface opposite to the first principal surface, and a reference electrode in …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Makoto Fujino",
+    "publicationDate": "2024-02-22",
+    "priorityDate": "2021-05-27",
+    "filingDate": "2023-11-02",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/d0/bb/22/2bf76a631d2caf/US20240063518A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A battery includes: a solid-state battery section having at least one power generating element including a first electrode layer, a second electrode layer, and a first solid electrolyte layer positioned between the first electrode layer and the second electrode layer; and a structure including a second solid electrolyte layer having a first principal surface in contact with the at least one power generating element on a side surface of the solid-state battery section and a second principal surface opposite to the first principal surface, and a reference electrode in contact with the second principal surface.",
+    "cpcCodes": [
+      "H01M50/569",
+      "H01M10/0562",
+      "H01M10/0585",
+      "H01M50/105",
+      "H01M50/112",
+      "H01M50/121",
+      "H01M50/124",
+      "H01M50/136",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M50/569",
+    "familyId": "84228567",
+    "applicationNumber": "US18/500,156",
+    "priorArtDate": "2021-05-27",
+    "claimsCount": 11,
+    "patentCitationsListed": 6,
+    "citedByListed": 1,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 5,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US11884174B2",
+    "canonicalPublicationId": "US11884174B2",
+    "sourceUrl": "https://patents.google.com/patent/US11884174B2/en",
+    "title": "Optical communication system for management of vehicle batteries",
+    "snippet": "A vehicle is provided that includes a battery management system with an energy storage device configured to power the vehicle. The energy storage device includes a battery module with: at least one sensor, a processor, and an optical transceiver. The battery management system also includes a …",
+    "assigneeObserved": "Toyota Motor Engineering & Manufacturing North America, Inc.",
+    "inventorObserved": "Neil T. Moloney",
+    "publicationDate": "2024-01-30",
+    "priorityDate": "2021-09-10",
+    "filingDate": "2021-09-10",
+    "grantDate": "2024-01-30",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/c1/8a/b5/0e8d19d77588ac/US11884174.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__a4df2f"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.5,
+    "themeMatchMethod": "QUERY_ONLY",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Toyota"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "QUERY_ONLY",
+        "confidence": 0.5,
+        "matchedKeyword": null
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A vehicle is provided that includes a battery management system with an energy storage device configured to power the vehicle. The energy storage device includes a battery module with: at least one sensor, a processor, and an optical transceiver. The battery management system also includes a control unit to control the energy storage device, and a control unit optical transceiver configured for bidirectional free-space optical communication with the battery module optical transceiver via a free-space optical communication link. The battery module processor is configured to receive sensor readings and transmit them to the control unit via the free-space optical communication link. Based on the sensor readings, the control unit sends commands to the battery module processor via the free-space optical communication link.",
+    "cpcCodes": [
+      "H04B10/1143",
+      "B60L53/305",
+      "B60L58/10",
+      "B60L58/13",
+      "B60L58/16",
+      "B60L58/21",
+      "B60L58/22",
+      "B60L58/26",
+      "B60L58/27",
+      "H04B10/1127",
+      "B60L2240/545",
+      "B60L2240/547",
+      "H04Q2213/1301",
+      "Y02T10/70"
+    ],
+    "cpcFirstCode": "H04B10/1143",
+    "familyId": "85480138",
+    "applicationNumber": "US17/471,434",
+    "priorArtDate": "2021-09-10",
+    "claimsCount": 20,
+    "patentCitationsListed": 11,
+    "citedByListed": 2,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 5,
+    "coverageWarnings": [
+      "THEME_UNCERTAIN: theme matched by search only, not by title/snippet text."
+    ],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US11877423B2",
+    "canonicalPublicationId": "US11877423B2",
+    "sourceUrl": "https://patents.google.com/patent/US11877423B2/en",
+    "title": "Battery thermal management with large area planar heat pipes",
+    "snippet": "A thermal management system to cool one or more battery packs of a battery system may include a heat pipe arrangement that includes a plurality of heat pipes, having a planar configuration, in thermal contact with the one or more battery packs to draw heat therefrom, and a heat sink arrangement …",
+    "assigneeObserved": "Toyota Motor Engineering And Manufacturing North America, Inc.",
+    "inventorObserved": "Gaohua Zhu",
+    "publicationDate": "2024-01-16",
+    "priorityDate": "2020-10-08",
+    "filingDate": "2020-10-08",
+    "grantDate": "2024-01-16",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/05/01/19/8ef155f30b489d/US11877423.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__a4df2f"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Toyota"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "battery thermal management",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A thermal management system to cool one or more battery packs of a battery system may include a heat pipe arrangement that includes a plurality of heat pipes, having a planar configuration, in thermal contact with the one or more battery packs to draw heat therefrom, and a heat sink arrangement that includes a plurality of heat sinks, in thermal contact with two or more edges of the heat pipe arrangement, to dissipate heat away from the heat pipe arrangement.",
+    "cpcCodes": [
+      "H05K7/20281",
+      "H01M10/613",
+      "H01M10/617",
+      "H01M10/6552",
+      "H01M10/6556",
+      "H01M50/204",
+      "H05K7/20254",
+      "H05K7/2039",
+      "H01M2220/20",
+      "Y02E60/10"
+    ],
+    "cpcFirstCode": "H05K7/20281",
+    "familyId": "80964508",
+    "applicationNumber": "US17/065,782",
+    "priorArtDate": "2020-10-08",
+    "claimsCount": 20,
+    "patentCitationsListed": 15,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 3,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20240006657A1",
+    "canonicalPublicationId": "US20240006657A1",
+    "sourceUrl": "https://patents.google.com/patent/US20240006657A1/en",
+    "title": "All solid state battery having anode current collector including elastic …",
+    "snippet": ". The battery according to claim 1 , wherein the electrolyte layer is solid electrolyte layer and the battery is all solid state battery. 3 . A car having an all solid state battery comprising: a power generation element including a cathode, a solid electrolyte layer, and an anode, in this order, and …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Ximeng LI",
+    "publicationDate": "2024-01-04",
+    "priorityDate": "2019-06-24",
+    "filingDate": "2023-09-14",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/c3/f1/53/abda60236a8724/US20240006657A1.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "toyota__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A main object of the present disclosure is to provide an all solid state battery with high coulomb efficiency even when the thickness of an anode active material layer is varied due to charge and discharge. The above object is achieved by providing an all solid state battery comprising: a power generation element including a cathode, a solid electrolyte layer, and an anode, in this order, and an exterior body storing the power generation element, and the anode includes at least an anode current collector, and the anode current collector includes a current collection part, and an elastic part placed on other side of the solid electrolyte layer, with respect to the current collection part.",
+    "cpcCodes": [
+      "H01M4/668",
+      "H01M10/0562",
+      "H01M10/0468",
+      "H01M10/052",
+      "H01M10/0525",
+      "H01M10/0585",
+      "H01M4/134",
+      "H01M4/382",
+      "H01M4/64",
+      "H01M4/667",
+      "H01M2004/021",
+      "H01M2004/027",
+      "H01M50/14",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M4/668",
+    "familyId": "73851449",
+    "applicationNumber": "US18/368,237",
+    "priorArtDate": "2019-06-24",
+    "claimsCount": 3,
+    "patentCitationsListed": 4,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 4,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US11724706B2",
+    "canonicalPublicationId": "US11724706B2",
+    "sourceUrl": "https://patents.google.com/patent/US11724706B2/en",
+    "title": "Preconditioning a fuel cell using route data",
+    "snippet": "… the heat. Since batteries generate less heat for the same amount of power (e.g., are more efficient), and battery cooling systems can be sized and packaged more easily, the temperature rise rate for batteries can be slower than fuel cells (e.g., using current state of the art cooling technology). A …",
+    "assigneeObserved": "Toyota Motor Engineering & Manufacturing North America, Inc.",
+    "inventorObserved": "Jared Farnsworth",
+    "publicationDate": "2023-08-15",
+    "priorityDate": "2021-03-25",
+    "filingDate": "2021-03-25",
+    "grantDate": "2023-08-15",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/c4/1b/f3/f603f999df05eb/US11724706.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__813486"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Toyota"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "battery cooling",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "Methods and systems may provide for technology to predict a future increase in power demand on a fuel cell based on route data associated with a vehicle powered by the fuel cell and reduce an operating temperature of the fuel cell prior to the future increase in power demand. The technology may also provide supplemental power from a battery to the vehicle while the operating temperature of the fuel cell is being reduced.",
+    "cpcCodes": [
+      "B60W50/0097",
+      "H01M16/006",
+      "H01M8/04552",
+      "H01M8/04604",
+      "H01M8/04701",
+      "H01M8/04708",
+      "H01M8/04723",
+      "H01M8/04768",
+      "H01M8/04947",
+      "H01M2220/20",
+      "Y02T90/40"
+    ],
+    "cpcFirstCode": "B60W50/0097",
+    "familyId": "83362981",
+    "applicationNumber": "US17/212,745",
+    "priorArtDate": "2021-03-25",
+    "claimsCount": 20,
+    "patentCitationsListed": 13,
+    "citedByListed": 6,
+    "assigneesDetail": [
+      "Toyota Motor Engineering and Manufacturing North America Inc"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 4,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US11710868B2",
+    "canonicalPublicationId": "US11710868B2",
+    "sourceUrl": "https://patents.google.com/patent/US11710868B2/en",
+    "title": "Battery pack and a method for charging and cooling the battery pack using an …",
+    "snippet": "… to cool a subset of the multiple battery modules. According to an aspect of the present disclosure, a method of charging and cooling a battery pack in a vehicle is provided. The method can include connecting a first interface in an external charging device to a second interface of the battery pack.",
+    "assigneeObserved": "Toyota Motor Engineering & Manufacturing North America, Inc.",
+    "inventorObserved": "Caleb M. Rogers",
+    "publicationDate": "2023-07-25",
+    "priorityDate": "2020-06-03",
+    "filingDate": "2020-06-03",
+    "grantDate": "2023-07-25",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/80/79/90/4fe5843c8f177f/US11710868.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "thermal"
+    ],
+    "matchedThemeNames": [
+      "Battery thermal management"
+    ],
+    "matchedQueryIds": [
+      "toyota__thermal__813486"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Toyota"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "thermal",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "battery cooling",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "Aspects of the disclosure provide a battery pack and a method for charging the battery pack externally. The battery pack can include a charging port configured to charge the battery pack, a cooling circuit configured to cool the battery pack in a vehicle, and a cooling interface configured to connect the cooling circuit with an external cooling device that is external to the vehicle. The charging port and the cooling interface can be integrated into a charging port assembly, the cooling interface has an inlet port and an outlet port that have high pressure quick disconnect leakless fittings, and the battery pack is configured to be charged externally via the charging port. The battery pack can include a plurality of isolating devices configured to determine whether the cooling circuit is connected to the external cooling device.",
+    "cpcCodes": [
+      "H01M10/625",
+      "B60L53/305",
+      "B60L58/26",
+      "H01M10/44",
+      "H01M10/48",
+      "H01M10/486",
+      "H01M10/613",
+      "H01M10/63",
+      "H01M10/6552",
+      "H01M10/6567",
+      "H01M10/66",
+      "H01M50/204",
+      "H01M50/249",
+      "H01R13/005",
+      "H01M2220/20",
+      "Y02E60/10",
+      "Y02T10/70",
+      "Y02T10/7072",
+      "Y02T90/12",
+      "Y02T90/16"
+    ],
+    "cpcFirstCode": "H01M10/625",
+    "familyId": "78818409",
+    "applicationNumber": "US16/891,967",
+    "priorArtDate": "2020-06-03",
+    "claimsCount": 8,
+    "patentCitationsListed": 21,
+    "citedByListed": 4,
+    "assigneesDetail": [
+      "Toyota Motor Engineering and Manufacturing North America Inc"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 6,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20230090463A1",
+    "canonicalPublicationId": "US20230090463A1",
+    "sourceUrl": "https://patents.google.com/patent/US20230090463A1/en",
+    "title": "Battery",
+    "snippet": "… element. For example, JP 2018-106984 A discloses that, with respect to an all-solid-state battery in which silicon particles having a specific average particle diameter are used as a negative electrode active material, a confining pressure of 10 MPa or 45 MPa is applied to a battery element. JP …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Masaki Hirase",
+    "publicationDate": "2023-03-23",
+    "priorityDate": "2020-05-28",
+    "filingDate": "2022-11-23",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/42/0d/4f/de32e00c775806/US20230090463A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A battery of the present disclosure includes a positive electrode, a negative electrode including graphite and zinc, and a solid electrolyte layer positioned between the positive electrode and the negative electrode. A ratio of a mass of zinc to a sum of a mass of graphite and the mass of zinc in the negative electrode is 10 mass % or more and 60 mass % or less. The above ratio may be 20 mass % or more and 40 mass % or less.",
+    "cpcCodes": [
+      "H01M4/133",
+      "H01M4/583",
+      "H01M10/052",
+      "H01M10/0525",
+      "H01M10/0562",
+      "H01M10/0565",
+      "H01M10/0585",
+      "H01M4/0404",
+      "H01M4/043",
+      "H01M4/134",
+      "H01M4/36",
+      "H01M4/38",
+      "H01M4/42",
+      "H01M4/587",
+      "H01M4/62",
+      "H01M2004/021",
+      "H01M2004/027",
+      "H01M2300/0068",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M4/133",
+    "familyId": "78723345",
+    "applicationNumber": "US18/058,602",
+    "priorArtDate": "2020-05-28",
+    "claimsCount": 9,
+    "patentCitationsListed": 0,
+    "citedByListed": 0,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 2,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20230061385A1",
+    "canonicalPublicationId": "US20230061385A1",
+    "sourceUrl": "https://patents.google.com/patent/US20230061385A1/en",
+    "title": "Battery",
+    "snippet": "In particular, in a solid-state battery, a solid electrolyte layer and a negative electrode active material layer each have a dense structure. Accordingly, the solid-state battery has little space to allow for the expansion of the negative electrode active material. Thus, solid-state batteries …",
+    "assigneeObserved": "Panasonic Intellectual Property Management Co., Ltd.",
+    "inventorObserved": "Kunihiko Mineya",
+    "publicationDate": "2023-03-02",
+    "priorityDate": "2020-04-24",
+    "filingDate": "2022-10-17",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/56/dc/7c/21a004a326cefb/US20230061385A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.9,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Panasonic Intellectual Property Management"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.9,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "PHRASE"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A battery of the present disclosure includes a positive electrode, a negative electrode, and an electrolyte layer located between the positive electrode and the negative electrode. The negative electrode includes a negative electrode current collector and a negative electrode active material layer located between the negative electrode current collector and the electrolyte layer. The negative electrode active material layer includes a first active material layer and a second active material layer located between the first active material layer and the electrolyte layer. The first active material layer contains, as a first active material, a material that forms an alloy with Li. The second active material layer contains a second active material and a solid electrolyte, and does not contain a material that forms an alloy with Li.",
+    "cpcCodes": [
+      "H01M10/0585",
+      "H01M4/366",
+      "H01M10/052",
+      "H01M10/0525",
+      "H01M10/0562",
+      "H01M4/13",
+      "H01M4/133",
+      "H01M4/134",
+      "H01M4/36",
+      "H01M4/364",
+      "H01M4/38",
+      "H01M4/382",
+      "H01M4/386",
+      "H01M4/387",
+      "H01M4/587",
+      "H01M4/62",
+      "H01M2004/021",
+      "H01M2004/027",
+      "H01M2300/0068",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M10/0585",
+    "familyId": "78270521",
+    "applicationNumber": "US18/047,182",
+    "priorArtDate": "2020-04-24",
+    "claimsCount": 8,
+    "patentCitationsListed": 0,
+    "citedByListed": 2,
+    "assigneesDetail": [
+      "Panasonic Intellectual Property Management Co Ltd"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 1,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US11515561B2",
+    "canonicalPublicationId": "US11515561B2",
+    "sourceUrl": "https://patents.google.com/patent/US11515561B2/en",
+    "title": "Secondary battery system and secondary battery control method",
+    "snippet": "A secondary battery system and a secondary battery control method, wherein the system and the method include a plurality of unit cells connected in series, and a recovery charging controller that performs recovery charging of charging the plurality of unit cells while generating a micro short- …",
+    "assigneeObserved": "Toyota Jidosha Kabushiki Kaisha",
+    "inventorObserved": "Kohei KOYAMADA",
+    "publicationDate": "2022-11-29",
+    "priorityDate": "2018-03-16",
+    "filingDate": "2019-03-13",
+    "grantDate": "2022-11-29",
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/cc/cc/3d/135a2e26a790b5/US11515561B2.pdf",
+    "matchedCompanyIds": [
+      "toyota"
+    ],
+    "matchedCompanyNames": [
+      "Toyota"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "toyota__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.95,
+    "assigneeMatchMethod": "EXACT_ALIAS",
+    "themeMatchConfidence": 0.5,
+    "themeMatchMethod": "QUERY_ONLY",
+    "companyMatchDetails": [
+      {
+        "companyId": "toyota",
+        "method": "EXACT_ALIAS",
+        "confidence": 0.95,
+        "matchedName": "Toyota Jidosha"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "QUERY_ONLY",
+        "confidence": 0.5,
+        "matchedKeyword": null
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A secondary battery system and a secondary battery control method, wherein the system and the method include a plurality of unit cells connected in series, and a recovery charging controller that performs recovery charging of charging the plurality of unit cells while generating a micro short-circuit in at least one of the plurality of unit cells by charging the plurality of unit cells at a predetermined recovery charging current value which is higher than a upper limit current value during normal charging, wherein the unit cells are all-solid-state lithium secondary battery unit cells.",
+    "cpcCodes": [
+      "H01M10/052",
+      "H01M10/044",
+      "G01R31/382",
+      "H01M10/0525",
+      "H01M10/4207",
+      "H01M10/4285",
+      "H01M10/441",
+      "H01M10/482",
+      "H01M10/486",
+      "H02J7/0014",
+      "H02J7/0029",
+      "H02J7/005",
+      "H02J7/52",
+      "H02J7/60",
+      "H02J7/685",
+      "H02J7/84",
+      "H02J7/875",
+      "H02J7/90",
+      "H02J7/61",
+      "Y02E60/10",
+      "Y02P70/50"
+    ],
+    "cpcFirstCode": "H01M10/052",
+    "familyId": "67906207",
+    "applicationNumber": "US16/351,941",
+    "priorArtDate": "2018-03-16",
+    "claimsCount": 10,
+    "patentCitationsListed": 18,
+    "citedByListed": 2,
+    "assigneesDetail": [
+      "Toyota Motor Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 3,
+    "coverageWarnings": [
+      "THEME_UNCERTAIN: theme matched by search only, not by title/snippet text."
+    ],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  },
+  {
+    "recordType": "PATENT",
+    "schemaVersion": "1.0",
+    "watchId": null,
+    "publicationNumber": "US20220367845A1",
+    "canonicalPublicationId": "US20220367845A1",
+    "sourceUrl": "https://patents.google.com/patent/US20220367845A1/en",
+    "title": "Positive electrode material and battery",
+    "snippet": "WO 2007/004590 A1 discloses an all-solid-state lithium battery using a positive electrode including a sulfide solid electrolyte. WO 2018/025582 A1 discloses an all-solid-state lithium battery including a halide solid electrolyte such as Li 3 YCl 6 or Li 3 YBr 6 . Furthermore, WO 2018/025582 A1 states that …",
+    "assigneeObserved": "Panasonic Holdings Corporation",
+    "inventorObserved": "Izuru Sasaki",
+    "publicationDate": "2022-11-17",
+    "priorityDate": "2020-02-05",
+    "filingDate": "2022-08-01",
+    "grantDate": null,
+    "countryCode": "US",
+    "language": "en",
+    "pdfUrl": "https://patentimages.storage.googleapis.com/68/ea/a9/a71f9e2813460b/US20220367845A1.pdf",
+    "matchedCompanyIds": [
+      "panasonic"
+    ],
+    "matchedCompanyNames": [
+      "Panasonic"
+    ],
+    "matchedThemeIds": [
+      "solid-state"
+    ],
+    "matchedThemeNames": [
+      "Solid-state battery"
+    ],
+    "matchedQueryIds": [
+      "panasonic__solid-state__677e25"
+    ],
+    "assigneeMatchConfidence": 0.75,
+    "assigneeMatchMethod": "TOKEN_BOUNDARY",
+    "themeMatchConfidence": 0.8,
+    "themeMatchMethod": "TEXT_MATCH",
+    "companyMatchDetails": [
+      {
+        "companyId": "panasonic",
+        "method": "TOKEN_BOUNDARY",
+        "confidence": 0.75,
+        "matchedName": "Panasonic"
+      }
+    ],
+    "themeMatchDetails": [
+      {
+        "themeId": "solid-state",
+        "method": "TEXT_MATCH",
+        "confidence": 0.8,
+        "matchedKeyword": "solid state battery",
+        "textMatchType": "ALL_WORDS"
+      }
+    ],
+    "observationType": "BASELINE_EXISTING",
+    "firstObservedAt": "2026-12-07T13:15:08.302Z",
+    "lastObservedAt": "2026-12-07T13:15:08.302Z",
+    "detailStatus": "OK",
+    "abstract": "A positive electrode material of the present disclosure includes a positive electrode active material, a first solid electrolyte including a sulfide solid electrolyte, and a second solid electrolyte including a halide solid electrolyte. A proportion x of a volume of the second solid electrolyte to a sum of a volume of the first solid electrolyte and the volume of the second solid electrolyte satisfies 20≤x≤95 in percentage. The proportion x satisfies, for example, 35.2≤x≤76.5 in percentage.",
+    "cpcCodes": [
+      "H01M4/131",
+      "H01M10/0525",
+      "H01M10/0562",
+      "H01M4/505",
+      "H01M4/525",
+      "H01M4/62",
+      "H01M2004/028",
+      "H01M2300/008",
+      "Y02E60/10"
+    ],
+    "cpcFirstCode": "H01M4/131",
+    "familyId": "77199957",
+    "applicationNumber": "US17/878,417",
+    "priorArtDate": "2020-02-05",
+    "claimsCount": 11,
+    "patentCitationsListed": 1,
+    "citedByListed": 6,
+    "assigneesDetail": [
+      "Toyota Motor Corp",
+      "Panasonic Holdings Corp"
+    ],
+    "evidenceStatus": "SEARCH_RESULT_AND_PATENT_PAGE",
+    "bestSearchPosition": 3,
+    "coverageWarnings": [],
+    "dataSource": "Google Patents via Scrapingdog",
+    "runId": "04pbz3qENckoLHd6U"
+  }
+]
